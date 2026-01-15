@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Currículo Fácil</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 30px 15px;
+      text-align: center;
+    }
+
+    section {
+      padding: 20px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    input, textarea, button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+
+    .curriculo {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      margin-top: 20px;
+      display: none;
+    }
+
+    .linha {
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+      margin: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Currículo Fácil</h1>
+  <p>Crie seu currículo em poucos minutos, mesmo sem experiência</p>
+</header>
+
+<section>
+  <h2>Preencha seus dados</h2>
+
+  <input id="nome" placeholder="Nome completo">
+  <input id="idade" placeholder="Idade">
+  <input id="telefone" placeholder="Telefone">
+  <input id="email" placeholder="E-mail">
+  <input id="objetivo" placeholder="Objetivo profissional">
+  <textarea id="escolaridade" placeholder="Escolaridade"></textarea>
+
+  <button onclick="gerarCurriculo()">Gerar Currículo</button>
+
+  <div class="curriculo" id="curriculo">
+    <h2 id="cNome"></h2>
+    <div class="linha"><strong>Idade:</strong> <span id="cIdade"></span></div>
+    <div class="linha"><strong>Telefone:</strong> <span id="cTelefone"></span></div>
+    <div class="linha"><strong>E-mail:</strong> <span id="cEmail"></span></div>
+    <div class="linha"><strong>Objetivo:</strong> <span id="cObjetivo"></span></div>
+    <div class="linha"><strong>Escolaridade:</strong> <span id="cEscolaridade"></span></div>
+  </div>
+</section>
+
+<footer>
+  © 2026 - Currículo Fácil
+</footer>
+
+<script>
+  function gerarCurriculo() {
+    document.getElementById("cNome").innerText =
+      document.getElementById("nome").value;
+
+    document.getElementById("cIdade").innerText =
+      document.getElementById("idade").value;
+
+    document.getElementById("cTelefone").innerText =
+      document.getElementById("telefone").value;
+
+    document.getElementById("cEmail").innerText =
+      document.getElementById("email").value;
+
+    document.getElementById("cObjetivo").innerText =
+      document.getElementById("objetivo").value;
+
+    document.getElementById("cEscolaridade").innerText =
+      document.getElementById("escolaridade").value;
+
+    document.getElementById("curriculo").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
